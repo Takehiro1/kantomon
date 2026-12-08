@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<title>KANTOMON International Community | 12/27 博多で国際交流</title>
+<meta name="description" content="12月27日（日）16時から博多駅周辺で、留学生と日本人学生の少人数交流会。参加費500円、一人参加OK。">
+<link rel="icon" type="image/png" href="img/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#063d31;--paper:#fff; --yellow:#ffc928; --orange:#ff8c00; --pink:#e0608a; --red:#d6302f; --mist:#f2f3f5;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans JP",system-ui,sans-serif;color:var(--ink);background:var(--mist);line-height:1.85;line-break:strict;word-break:auto-phrase}
+.page{max-width:560px;margin:0 auto;background:var(--paper);overflow:hidden;padding-bottom:96px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+html[lang="ja"] .en, html[lang="en"] .ja{display:none !important}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand img{width:auto;object-fit:contain}
+.brand .mark{height:42px}
+.brand .word{height:34px}
+.lang{font:inherit;font-weight:700;font-size:13px;color:var(--ink);background:var(--paper);border:2px solid var(--ink);border-radius:999px;padding:4px 14px;min-height:44px;cursor:pointer;white-space:nowrap}
+
+/* hero: the flyer's four photos with the two city names standing at both edges */
+.hero{position:relative}
+.collage{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:56vw 52vw}
+@media (min-width:560px){.collage{grid-template-rows:314px 291px}}
+.collage .a{grid-column:1 / 3}
+.collage .a img{object-position:60% 40%}
+.collage .b img{object-position:18% 50%}
+.collage .c{grid-column:1 / 3}
+.collage .c img{object-position:30% 60%}
+.collage .d img{object-position:50% 70%}
+.collage figure{min-width:0;min-height:0}
+.city{position:absolute;top:8px;writing-mode:vertical-rl;font-weight:900;font-size:min(22vw,124px);line-height:1;color:var(--yellow);text-shadow:4px 4px 0 var(--pink);pointer-events:none;opacity:.92}
+.city.left{left:4px}
+.city.right{right:4px}
+.catch{padding:22px 20px 0;font-size:clamp(28px,8.4vw,44px);font-weight:900;line-height:1.35}
+
+.when{padding:14px 20px 36px}
+.date{font-size:clamp(60px,19vw,104px);font-weight:900;line-height:1.05;letter-spacing:-.02em}
+.date > span{font-size:.3em;margin-left:.4em;letter-spacing:0}
+.time{font-size:26px;font-weight:700}
+.where{font-size:16px}
+
+section{padding:36px 20px}
+h2{font-size:23px;font-weight:900;line-height:1.5;margin-bottom:14px}
+.you{background:var(--yellow)}
+
+.flow{list-style:none;position:relative;margin-left:6px}
+.flow::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:4px;background:var(--yellow);transform-origin:top;transform:scaleY(var(--drawn,1))}
+.flow li{position:relative;padding:0 0 22px 26px}
+.flow li:last-child{padding-bottom:0}
+.flow li::before{content:"";position:absolute;left:-5px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--orange)}
+.flow time{display:block;font-weight:900;font-size:19px;line-height:1.5}
+.flow p{font-size:15px}
+
+.info{background:var(--mist)}
+dl{display:grid;grid-template-columns:auto 1fr;column-gap:18px;row-gap:10px}
+dt{font-weight:700;white-space:nowrap}
+.price{color:var(--red);font-weight:900}
+
+.trips{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 -20px}
+.trips figure{aspect-ratio:1;min-width:0}
+.trips figure:first-child{grid-column:1 / -1;aspect-ratio:4/3}
+.note{font-size:13px;margin-top:10px}
+
+.person{display:grid;grid-template-columns:96px 1fr;column-gap:16px;margin-top:30px;align-items:center}
+.person figure{width:96px;height:96px;border-radius:50%;overflow:hidden;border:4px solid var(--yellow)}
+.person > div{display:contents}
+.person h3{font-size:21px;line-height:1.5}
+.person h3 small{display:block;font-size:13px;font-weight:400}
+.person .why{grid-column:1 / -1;font-size:15px}
+.person .why p{margin-top:12px}
+
+footer{border-top:8px solid var(--orange);padding:32px 20px 16px;font-weight:700;font-size:14px;text-align:center}
+footer img{width:min(300px,80%);height:auto;margin:0 auto 14px}
+
+.apply{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(520px,calc(100% - 28px));display:block;text-align:center;background:var(--red);color:#fff;font-weight:900;font-size:19px;padding:15px;border-radius:999px;text-decoration:none;box-shadow:0 6px 20px rgba(6,61,49,.35)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* motion: only when the script adds .motion, so the page reads fine without it */
+.motion .collage figure{overflow:hidden;animation:photo-in .7s ease-out both}
+.motion .collage .b{animation-delay:.12s}
+.motion .collage .c{animation-delay:.24s}
+.motion .collage .d{animation-delay:.36s}
+.motion .city{translate:0 var(--drift,0px)}
+.motion .city.left{animation:from-left .8s cubic-bezier(.2,.9,.25,1.15) .5s both}
+.motion .city.right{animation:from-right .8s cubic-bezier(.2,.9,.25,1.15) .5s both}
+.motion .catch{animation:rise .6s ease-out .75s both}
+.motion .apply{animation:button-up .5s ease-out 1.1s both;transition:scale .15s ease-out}
+.apply:active{scale:.97}
+
+.motion .reveal{opacity:0;translate:0 28px;transition:opacity .6s ease-out,translate .6s ease-out}
+.motion .reveal.seen{opacity:1;translate:0 0}
+.motion .trips figure{overflow:hidden}
+.motion .trips img{scale:1.18;transition:scale 1.4s ease-out}
+.motion .trips figure.seen img{scale:1}
+.motion .flow li::before{scale:0;transition:scale .35s cubic-bezier(.2,.9,.25,1.6)}
+.motion .flow li.seen::before{scale:1}
+
+@keyframes photo-in{from{opacity:0;scale:1.08}to{opacity:1;scale:1}}
+@keyframes from-left{from{opacity:0;transform:translateX(-110%)}to{opacity:.92;transform:none}}
+@keyframes from-right{from{opacity:0;transform:translateX(110%)}to{opacity:.92;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes button-up{from{opacity:0;translate:0 90px}to{opacity:1;translate:0 0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header class="top">
+  <p class="brand"><img class="mark" src="img/logo-mark.png" alt=""><img class="word" src="img/logo-word.png" alt="KANTOMON International Community"></p>
+  <button class="lang" type="button" id="lang">English</button>
+</header>
+
+<main>
+<div class="hero">
+  <div class="collage">
+    <figure class="a"><img src="img/hero-1.jpg" alt="食べ物を手に笑う人たち"></figure>
+    <figure class="b"><img src="img/hero-2.jpg" alt="長いテーブルを囲む食事会"></figure>
+    <figure class="c"><img src="img/hero-3.jpg" alt="バスの前で撮った2人"></figure>
+    <figure class="d"><img src="img/hero-4.jpg" alt="カフェの丸テーブルを囲む4人"></figure>
+  </div>
+  <p class="city left" aria-hidden="true">下関</p>
+  <p class="city right" aria-hidden="true">福岡</p>
+</div>
+
+<h1 class="catch">
+  <span class="ja">博多で海外旅行気分、<br>味わわない？</span>
+  <span class="en">Feel like you're abroad, right here in Hakata.</span>
+</h1>
+
+<div class="when">
+  <p class="date">12.27<span><span class="ja">日曜</span><span class="en">Sun</span></span></p>
+  <p class="time">16:00–18:00</p>
+  <p class="where">
+    <span class="ja">博多駅周辺（会場は申込後にお知らせします）<br>第1回 留学生×日本人の少人数交流会</span>
+    <span class="en">Near Hakata Station (venue shared after you apply)<br>Our first small meetup for international and Japanese students</span>
+  </p>
+</div>
+
+<section class="you">
+  <h2>
+    <span class="ja">留学生と話したいけど、<br>環境がないあなたへ。</span>
+    <span class="en">New to Japan, and want to talk with students here?</span>
+  </h2>
+  <p class="ja">英語ができなくても大丈夫。話したいという気持ちがあれば伝わります。<br>「いつものメンバー」の外で、人数より深さを大事にして話す場です。</p>
+  <p class="en">Your Japanese doesn't need to be perfect. Wanting to talk is enough. We keep the group small so you can have real conversations beyond your usual circle.</p>
+</section>
+
+<section>
+  <h2><span class="ja">当日の流れ</span><span class="en">What happens on the day</span></h2>
+  <ol class="flow">
+    <li><time>15:30</time><p><span class="ja">入場できます</span><span class="en">Doors open</span></p></li>
+    <li><time>16:00</time><p><span class="ja">はじめの挨拶と、自己紹介ゲーム</span><span class="en">Welcome and icebreaker games</span></p></li>
+    <li><time>16:30</time><p><span class="ja">4〜5人で少人数トーク（途中でグループ替え）<br>留学生の「日本で一番驚いたこと」や、推しと夢の話</span><span class="en">Talks in groups of 4–5, then we switch groups<br>What surprised you most in Japan? Your favorite things and your dreams</span></p></li>
+    <li><time>17:30</time><p><span class="ja">自由に交流</span><span class="en">Free time to mingle</span></p></li>
+    <li><time>17:50</time><p><span class="ja">集合写真とSNS交換</span><span class="en">Group photo and swapping social accounts</span></p></li>
+  </ol>
+</section>
+
+<section class="info">
+  <h2><span class="ja">参加するには</span><span class="en">Before you come</span></h2>
+  <dl>
+    <dt><span class="ja">参加費</span><span class="en">Fee</span></dt>
+    <dd class="price"><span class="ja">500円</span><span class="en">¥500</span></dd>
+    <dt><span class="ja">定員</span><span class="en">Spots</span></dt>
+    <dd><span class="ja">15〜20人</span><span class="en">15–20 people</span></dd>
+    <dt><span class="ja">対象</span><span class="en">Who</span></dt>
+    <dd><span class="ja">学生が中心（社会人も可）。一人参加OK</span><span class="en">Mainly students; others welcome. Coming alone is fine</span></dd>
+    <dt><span class="ja">言語</span><span class="en">Languages</span></dt>
+    <dd><span class="ja">日本語、英語など</span><span class="en">Japanese, English and more</span></dd>
+    <dt><span class="ja">飲食</span><span class="en">Food</span></dt>
+    <dd><span class="ja">持ち込みOK（主催からは軽いお菓子程度）</span><span class="en">Bring your own (we only provide light snacks)</span></dd>
+    <dt><span class="ja">お願い</span><span class="en">Bonus</span></dt>
+    <dd><span class="ja">よければ、国際交流イベントが初めての友達を1人誘ってください</span><span class="en">If you can, bring one friend who has never been to an exchange event</span></dd>
+  </dl>
+</section>
+
+<section>
+  <h2><span class="ja">こんな時間が好きで、始めます</span><span class="en">The kind of time we want to share</span></h2>
+  <div class="trips">
+    <figure><img src="img/trip-1.jpg" alt="麺料理を囲んで撮った集合写真" loading="lazy"></figure>
+    <figure><img src="img/trip-2.jpg?v=2" alt="看板の前に並んだ4人" loading="lazy"></figure>
+    <figure><img src="img/trip-3.jpg" alt="遊覧船の上の2人" loading="lazy"></figure>
+  </div>
+  <p class="note"><span class="ja">写真は、運営の2人がこれまで旅先などで撮ったものです。KANTOMONのイベントは今回が第1回です。</span><span class="en">These photos are from our own travels. This is KANTOMON's very first event.</span></p>
+</section>
+
+<section>
+  <h2><span class="ja">なぜ、この2人で始めるのか</span><span class="en">Why we're starting this</span></h2>
+  <div class="person">
+    <figure><img src="img/matsutake.jpg" alt="松茸" loading="lazy"></figure>
+    <div>
+      <h3><span class="ja">松茸<small>九州大学 農学部2年</small></span><span class="en">Matsutake<small>Kyushu University, 2nd year, Agriculture</small></span></h3>
+      <div class="ja why">
+        <p>3度の韓国旅で、現地で出会ったフランス人や韓国人と意気投合し、一緒にご飯を食べたり、遊んだりしました。</p>
+        <p>言葉が拙くても、情熱とフランクさ、そして「話したい」という気持ちがあれば、心は通う。<br>それを知って、ありのままの自分を解放できる感覚に出会いました。</p>
+        <p>一方で、日本の大学には、挑戦や夢を語る人を冷やかす空気があると感じています。<br>それは、とてももったいないことです。</p>
+        <p>高いお金を払って海外に行かなくても、福岡にいながら自分を解放できる。<br>そんなきっかけになる場所を、自分の手で作りたいです。</p>
+      </div>
+      <div class="en why">
+        <p>Over three trips to Korea, I hit it off with people from France and Korea whom I met there. We ate together and hung out.</p>
+        <p>Even with clumsy words, passion, openness and the wish to talk are enough to connect. Learning that, I discovered what it feels like to be free to be myself.</p>
+        <p>At universities in Japan, though, I sense a mood of mocking people who talk about their dreams or try something new. That's a real waste.</p>
+        <p>You shouldn't need an expensive trip abroad to feel free. I want to build, with my own hands, a place in Fukuoka that can be that spark.</p>
+      </div>
+    </div>
+  </div>
+  <div class="person">
+    <figure><img src="img/kouki.jpg" alt="こうき" loading="lazy"></figure>
+    <div>
+      <h3><span class="ja">こうき<small>下関市立大学 経済学部3年</small></span><span class="en">Kouki<small>Shimonoseki City University, 3rd year, Economics</small></span></h3>
+      <div class="ja why">
+        <p>トルコに1年留学し、インドネシアで2週間インターンをしました。現地では国籍を問わず、たくさんの人と深く話して、つながることができました。</p>
+        <p>日本に来る交換留学生がいられるのは、半年から1年。その時間で日本人と本当のつながりを作って、「日本に来てよかった」と心から思ってほしいです。</p>
+        <p>下関では、留学生は留学生同士で固まり、参加する日本人もいつも同じ顔ぶれになりがちです。学生の多い福岡と組めば、一つの大学では作れない場ができると考えています。</p>
+      </div>
+      <div class="en why">
+        <p>I spent a year studying in Turkey and two weeks interning in Indonesia. I talked deeply with many people of many nationalities and built real connections.</p>
+        <p>Exchange students are in Japan for only six months to a year. I want them to make real connections with Japanese students and truly feel glad they came.</p>
+        <p>In Shimonoseki, exchange students tend to stick together, and the Japanese students who join are usually the same few. Teaming up with Fukuoka, we can create what one university can't.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="img/logo-full.png" alt="KANTOMON International Community">
+  <p><span class="ja">九州大学×下関市立大学の学生団体</span><span class="en">A student group from Kyushu University and Shimonoseki City University</span></p>
+</footer>
+
+<a class="apply" href="https://docs.google.com/forms/d/e/1FAIpQLSdu4prJwzrI1ug2HE_OkoS5aGRkJGvuJyQKLFQQBxJ7II1ZnQ/viewform" target="_blank" rel="noopener">
+  <span class="ja">12/27に申し込む（500円）</span><span class="en">Apply for Dec 27 (¥500)</span>
+</a>
+</div>
+
+<script>
+  var root = document.documentElement, btn = document.getElementById('lang');
+  function setLang(l){ root.lang = l; btn.textContent = l === 'ja' ? 'English' : '日本語'; }
+  btn.addEventListener('click', function(){ setLang(root.lang === 'ja' ? 'en' : 'ja'); });
+  if (location.hash === '#en' || !navigator.language.startsWith('ja')) setLang('en');
+
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    root.classList.add('motion');
+
+    // show things once, as they scroll into view
+    var seen = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('seen'); seen.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -12% 0px' });
+    document.querySelectorAll('.when, section h2, .you p, dl, .person, .note, footer img').forEach(function(el){
+      el.classList.add('reveal'); seen.observe(el);
+    });
+    document.querySelectorAll('.trips figure, .flow li').forEach(function(el){ seen.observe(el); });
+
+    // the city names drift apart and the timeline draws itself while scrolling
+    var flow = document.querySelector('.flow'), cities = document.querySelectorAll('.city'), waiting = false;
+    function onScroll(){
+      waiting = false;
+      var y = Math.min(window.scrollY, 600);
+      cities[0].style.setProperty('--drift', (y * 0.22) + 'px');
+      cities[1].style.setProperty('--drift', (y * 0.34) + 'px');
+      var box = flow.getBoundingClientRect();
+      var drawn = (window.innerHeight * 0.8 - box.top) / box.height;
+      flow.style.setProperty('--drawn', Math.max(0, Math.min(1, drawn)));
+    }
+    window.addEventListener('scroll', function(){
+      if (!waiting) { waiting = true; requestAnimationFrame(onScroll); }
+    }, { passive: true });
+    onScroll();
+  }
+</script>
+</body>
+</html>
